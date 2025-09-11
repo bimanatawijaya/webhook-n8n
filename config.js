@@ -1,6 +1,6 @@
 window.env = (function () {
     const vars = {
-      URL_WEBHOOK: "URL WEBHOOK n8n",
+      URL_WEBHOOK: "https://golearnn8n.app.n8n.cloud/webhook/n8n_chatbot",
     };
   
     return {
